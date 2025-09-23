@@ -42,8 +42,8 @@ const Header = () => {
       <header
         className={`header left-0 top-0 z-40 flex w-full items-center ${
           sticky
-            ? "fixed z-[9999] bg-white !bg-opacity-80 shadow-sticky backdrop-blur-md transition dark:bg-transparent dark:shadow-sticky-dark"
-            : "absolute bg-transparent"
+            ? "fixed z-[9999] bg-black !bg-opacity-90 shadow-sticky backdrop-blur-md transition dark:bg-black dark:shadow-sticky-dark"
+            : "absolute bg-black"
         }`}
       >
         <div className="container">
@@ -56,19 +56,13 @@ const Header = () => {
                 }`}
               >
                 <Image
-                  src="/images/logo/chessapex-black.svg"
-                  alt="logo"
-                  width={140}
-                  height={30}
-                  className="w-full dark:hidden"
+                  src="images\logo\Chess-Learning-circle-white.svg.svg"
+                  alt="Cresta Learning Logo"
+                  width={500}
+                  height={350}
                 />
-                <Image
-                  src="/images/logo/chessapex-white.svg"
-                  alt="logo"
-                  width={140}
-                  height={30}
-                  className="hidden w-full dark:block"
-                />
+
+
               </Link>
             </div>
             <div className="flex w-full items-center justify-between px-4">
@@ -177,3 +171,5 @@ const Header = () => {
 };
 
 export default Header;
+
+

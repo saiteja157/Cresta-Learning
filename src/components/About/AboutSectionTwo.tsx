@@ -6,8 +6,8 @@ const AboutSectionTwo = () => {
     <section className="py-16 md:py-20 lg:py-28">
       <div className="container">
         <SectionTitle
-          title="Why Choose ChessApex?"
-          paragraph="At ChessApex, we unlock your potential through chess with expert trainers, personalized lessons, and a comprehensive curriculum for all skill levels."
+          title="Why Choose Cresta Learning?"
+          paragraph="At Cresta Learning, we empower every learner through expert coaching, customized lesson plans, and a thoughtfully designed curriculum that supports all levels of play."
           center
           mb="80px"
         />
@@ -38,8 +38,7 @@ const AboutSectionTwo = () => {
                   Expert Coaching
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color dark:text-gray-400 sm:text-lg sm:leading-relaxed">
-                  Learn from internationally recognized chess masters with years
-                  of experience.
+                Learn from accomplished chess masters with a strong track record in both competition and mentoring excellence.
                 </p>
               </div>
               <div className="mb-9">
@@ -47,8 +46,7 @@ const AboutSectionTwo = () => {
                   Personalized Learning Paths
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color dark:text-gray-400 sm:text-lg sm:leading-relaxed">
-                  Tailored lessons based on individual skill levels to
-                  accelerate progress.
+                Advance through lesson plans customized to your unique skill level, pace, and goals.
                 </p>
               </div>
               <div className="mb-1">
@@ -56,8 +54,7 @@ const AboutSectionTwo = () => {
                   Interactive Live Sessions
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color dark:text-gray-400 sm:text-lg sm:leading-relaxed">
-                  Engage in dynamic and real-time training sessions that enhance
-                  learning and retention
+                Experience real-time, engaging classes that sharpen understanding and build strategic clarity.
                 </p>
               </div>
             </div>

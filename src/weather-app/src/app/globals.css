@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAFAF6; /* Soft White */
+  --foreground: #3A3A3A; /* Slate Grey */
   --font-geist-sans: "Geist", sans-serif;
   --font-geist-mono: "Geist Mono", monospace;
 }
@@ -16,8 +16,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #2E4E42; /* Deep Moss Green */
+    --foreground: #FAFAF6; /* Soft White */
   }
 }
 

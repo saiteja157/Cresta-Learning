@@ -14,7 +14,7 @@ const Video = () => {
       <div className="container">
         <SectionTitle
           title="Unlock Your Chess Potential"
-          paragraph="Join us at ChessApex to enhance your chess skills with expert guidance, engaging classes, and affordable pricing tailored for all levels."
+          paragraph="Join Cresta Learning to sharpen your skills through expert-led sessions, immersive lessons, and accessible plans—crafted for learners at every level."
           center
           mb="80px"
         />

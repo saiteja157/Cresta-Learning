@@ -12,8 +12,8 @@ import Video from "@/components/Video";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "ChessApex",
-  description: "Elevate Your Skills at ChessApex",
+  title: "Cresta Learning",
+  description: "Elevate Your Skills at Cresta Learning",
   // other metadata
 };
 

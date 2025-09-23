@@ -7,21 +7,21 @@ const ServicesPage = () => {
     {
       title: "Trial Class",
       description:
-        "Explore the basics of chess in our free trial class, perfect for newcomers. Learn essential moves and strategies in an interactive session. This class is designed to spark your passion for chess and prepare you for competitive play. An expert trainer will guide you step by step.",
+        "Experience the power of personalized learning with our free one-on-one trial class. Perfect for beginners, this interactive session introduces the fundamentals of chess from basic moves to early strategies guided step-by-step by an expert coach. Designed to ignite curiosity and build confidence from the very first move.",
       image: "/images/services/A young student sitt.jpg",
       link: "/services/start-trial",
     },
     {
-      title: "Group Chess Class",
+      title: "Foundational Chess Class",
       description:
-        "Join a community of learners to enhance your skills in group chess classes. Enjoy friendly competition while improving your strategy and teamwork. Suitable for all levels, these sessions focus on critical thinking and tactical play. Have fun while sharpening your chess game.",
+        "Lay a strong strategic base through our private foundational sessions. Ideal for learners at any level, these one-on-one classes focus on core concepts, tactical thinking, and consistent skill development all in a highly personalized format. Build your chess mindset in a supportive, goal-oriented environment.",
       image: "/images/services/Group.jpg",
       link: "/services/group-class",
     },
     {
-      title: "The Private Chess Class",
+      title: "Advanced Chess Class",
       description:
-        "Take your chess to the next level with private, one-on-one lessons. These tailored sessions offer personalized guidance from an expert. Ideal for serious learners seeking in-depth feedback and a customized approach. Achieve your goals faster with focused mentorship.",
+        "Sharpen your competitive edge with our advanced private coaching. These customized sessions dive deep into high-level strategies, advanced openings, endgame techniques, and tournament preparation. Ideal for serious players, each class is tailored to your unique style, strengths, and growth trajectory.",
       image: "/images/services/A oneonone chess les (1).jpg",
       link: "/services/private-class",
     },
@@ -35,7 +35,7 @@ const ServicesPage = () => {
           { name: "Home", href: "/" },
           { name: "Services", href: "/services" },
         ]}
-        description="Explore our range of chess training programs designed to enhance your skills, no matter your level of expertise."
+        description="At Cresta Learning, we offer expertly crafted chess training programs tailored for every stage of a learner’s journey. Whether you're just discovering the game or aiming to sharpen your competitive edge, our structured coaching approach blends strategy, discipline, and personalized guidance to help you grow with confidence."
       />
       <section className="py-16 md:py-20 lg:py-28">
         <div className="container mx-auto px-4">

@@ -2,10 +2,12 @@ import Link from "next/link";
 
 const Breadcrumb = ({
   pageName,
+  subline,
   description,
   path,
 }: {
   pageName: string;
+  subline?: string;
   description: string;
   path: { name: string; href: string }[]; // Accepting the path as an array of objects
 }) => {
@@ -19,6 +21,11 @@ const Breadcrumb = ({
                 <h1 className="mb-5 text-2xl font-bold text-black dark:text-white sm:text-3xl">
                   {pageName}
                 </h1>
+                {subline && (
+                  <h2 className="mb-3 text-lg font-semibold text-black dark:text-white sm:text-xl">
+                    {subline}
+                  </h2>
+                  )}
                 <p className="text-base font-medium leading-relaxed text-body-color dark:text-gray-300">
                   {description}
                 </p>

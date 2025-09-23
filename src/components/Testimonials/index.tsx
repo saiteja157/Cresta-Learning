@@ -5,29 +5,28 @@ import SingleTestimonial from "./SingleTestimonial";
 const testimonialData: Testimonial[] = [
   {
     id: 1,
-    name: "Musharof Chy",
+    name: "— Pallavi R.",
     designation: "Founder @TailGrids",
-    content:
-      "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community.",
-    image: "/images/testimonials/auth-01.png",
+    content: "My son was struggling with focus and patience. Since joining Cresta Learning, I’ve seen a complete transformation. He’s more disciplined, thinks ahead, and most importantly, he enjoys learning again.”",
     star: 5,
+    image: ""
   },
   {
     id: 2,
-    name: "Devid Weilium",
+    name: "— Rohan M.",
     designation: "Founder @UIdeck",
     content:
-      "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community.",
-    image: "/images/testimonials/auth-02.png",
+      "Cresta’s teaching style is unlike anything we’ve experienced. The sessions are fun, insightful, and challenging. I’ve grown tremendously as both a player and a thinker.",
+    image: "",
     star: 5,
   },
   {
     id: 3,
-    name: "Lethium Frenci",
+    name: "— Sara K.",
     designation: "Founder @Lineicons",
     content:
-      "Our members are so impressed. It's intuitive. It's clean. It's distraction free. If you're building a community.",
-    image: "/images/testimonials/auth-03.png",
+      "What stood out for me was how personal everything felt. The coach really understood where I was getting stuck and helped me break through. Every class made me better, not just at chess but at thinking.",
+    image: "",
     star: 5,
   },
 ];
@@ -37,8 +36,8 @@ const Testimonials = () => {
     <section className="relative z-10 bg-amber-50 py-16 dark:bg-bg-color-dark md:py-20 lg:py-28">
       <div className="container">
         <SectionTitle
-          title="What Our Users Says"
-          paragraph="There are many variations of passages of Lorem Ipsum available but the majority have suffered alteration in some form."
+          title="What Our Learners Says"
+          paragraph="Genuine voices from our community discover how Cresta Learning has helped students sharpen their skills, boost confidence, and embrace the joy of chess."
           center
         />
 

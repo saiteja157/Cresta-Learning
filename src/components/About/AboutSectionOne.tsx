@@ -24,8 +24,8 @@ const AboutSectionOne = () => {
           <div className="-mx-4 flex flex-wrap items-center">
             <div className="w-full px-4 lg:w-1/2">
               <SectionTitle
-                title="What Makes ChessApex Stand Out?"
-                paragraph="ChessApex provides a unique learning experience designed to help players grow strategically, mentally, and competitively. Whether you're learning for fun or aiming for competition, we have something for everyone."
+                title="What Sets Cresta Learning Apart"
+                paragraph="Cresta Learning delivers a distinctive chess education experience that nurtures strategic thinking, mental agility, and competitive confidence. Whether you're exploring chess as a passion or preparing for tournaments, our programs are thoughtfully crafted to support every learner’s journey."
                 mb="44px"
               />
 
@@ -35,15 +35,15 @@ const AboutSectionOne = () => {
               >
                 <div className="mx-[-12px] flex flex-wrap">
                   <div className="w-full px-3 sm:w-1/2 lg:w-full xl:w-1/2">
-                    <List text="Tailored Training Programs" />
-                    <List text="Real-Time Game Analysis" />
-                    <List text="Progress Tracking Tools" />
+                    <List text="Tailored Learning Paths" />
+                    <List text="Live Game Insights" />
+                    <List text="Performance Tracking & Feedback" />
                   </div>
 
                   <div className="w-full px-3 sm:w-1/2 lg:w-full xl:w-1/2">
-                    <List text="Learn from Grandmasters" />
-                    <List text="Interactive Problem Solving" />
-                    <List text="Flexible Learning Schedules" />
+                    <List text="Learn from Elite Coaches" />
+                    <List text="Tactical & Strategic Challenges" />
+                    <List text="Flexible Scheduling Options" />
                   </div>
                 </div>
               </div>

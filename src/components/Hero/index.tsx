@@ -12,13 +12,10 @@ const Hero = () => {
             <div className="w-full px-4">
               <div className="mx-auto max-w-[800px] text-center">
                 <h1 className="mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  Elevate Your Chess Game with Expert Coaching
+                  Master the Game. Sharpen the Mind.
                 </h1>
                 <p className="mb-12 text-base !leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
-                  Join ChessApex to learn, improve, and master chess from the
-                  best. Whether you’re a beginner eager to learn the basics or
-                  an experienced player aiming to refine your strategies, our
-                  expert coach is here to guide you every step of the way.
+                  Discover world-class online chess classes designed to elevate thinking, focus, and strategic ability. At Cresta Learning, we offer personalized chess coaching for every skill level from curious beginners to advanced players refining their edge. Learn from expert coaches who guide you move by move, helping you grow both on and off the board.
                 </p>
 
                 <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">

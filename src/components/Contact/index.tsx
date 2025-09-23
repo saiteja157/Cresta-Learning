@@ -15,7 +15,7 @@ const Contact = () => {
                 Need Help?
               </h2>
               <p className="mb-12 text-base font-medium text-body-color dark:text-gray-400">
-                Our support team will get back to you ASAP via email.
+              Our team is here to guide you with clarity and care.
               </p>
               <form>
                 <div className="-mx-4 flex flex-wrap">

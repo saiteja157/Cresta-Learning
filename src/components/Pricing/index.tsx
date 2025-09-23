@@ -12,7 +12,7 @@ const Pricing = () => {
       <div className="container">
         <SectionTitle
           title="Affordable Chess Coaching Plans"
-          paragraph="Join ChessApex to elevate your chess game with expert coaching at a price that suits you. Flexible monthly and yearly plans available."
+          paragraph="Join Cresta Learning to elevate your chess game with expert coaching at a price that suits you. Flexible monthly and yearly plans available."
           center
           width="665px"
         />

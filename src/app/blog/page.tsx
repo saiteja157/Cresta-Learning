@@ -5,7 +5,7 @@ import Breadcrumb from "@/components/Common/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "ChessApex",
+  title: "Cresta Learning",
   // other metadata
 };
 

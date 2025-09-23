@@ -4,7 +4,7 @@ import Contact from "@/components/Contact";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "ChessApex",
+  title: "Cresta Learning",
   // other metadata
 };
 
@@ -16,8 +16,8 @@ const ContactPage = () => {
           { name: "Home", href: "/" },
           { name: "Support", href: "/contact" },
         ]}
-        pageName="Contact Page"
-        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. In varius eros eget sapien consectetur ultrices. Ut quis dapibus libero."
+        pageName="Let's Connect"
+        description="At Cresta Learning, communication is part of our commitment to quality. If you're exploring our programs or already learning with us, we’re here to ensure your experience is smooth, informed, and rewarding. Reach out and expect thoughtful, timely support."
       />
 
       <Contact />

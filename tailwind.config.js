@@ -37,25 +37,25 @@ module.exports = {
       colors: {
         current: "currentColor",
         transparent: "transparent",
-        white: "#FFFFFF",
-        black: "#000000",
-        dark: "#000000",
-        primary: "#FF520E", // Updated primary color
-        yellow: "#FBB040",
-        "bg-color-dark": "#0d0d0d", // Background color for dark mode
-        "bg-light": "#F5F5F5", // Background color for light mode
+        white: "#F6F6F6", // Porcelain White
+        black: "#101010", // Jet Black
+        dark: "#101010", // Jet Black
+        primary: "#4B2E39", // Deep Wine
+        secondary: "#C1A471", // Soft Bronze
+        "bg-color-dark": "#101010", // Jet Black
+        "bg-light": "#F6F6F6", // Porcelain White
         "body-color": {
-          DEFAULT: "#333333", // Adjusted for better contrast
-          dark: "#CCCCCC", // Adjusted for better contrast in dark mode
+          DEFAULT: "#101010", // Jet Black
+          dark: "#F6F6F6", // Porcelain White
         },
         stroke: {
-          stroke: "#E3E8EF",
-          dark: "#353943",
+          stroke: "#4B2E39", // Deep Wine
+          dark: "#C1A471", // Soft Bronze
         },
         gray: {
           ...colors.gray,
-          dark: "#1E232E",
-          light: "#F0F2F9",
+          dark: "#101010", // Jet Black
+          light: "#F6F6F6", // Porcelain White
         },
       },
 
