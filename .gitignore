@@ -30,3 +30,34 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# additional ignores
+# subproject dependencies and builds
+Cresta_Learning/node_modules/
+Cresta_Learning/.next/
+Cresta_Learning/cache/
+Cresta_Learning/server/
+Cresta_Learning/static/
+Cresta_Learning/react-loadable-manifest.json
+Cresta_Learning/build-manifest.json
+Cresta_Learning/app-build-manifest.json
+Cresta_Learning/trace
+Cresta_Learning/next-env.d.ts
+
+# workspace build artifacts and caches
+cache/
+server/
+static/
+react-loadable-manifest.json
+build-manifest.json
+app-build-manifest.json
+trace
+next-env.d.ts
+
+# archives, temp, profiles
+*.zip
+*.tmp
+*.old
+*.bak
+*.code-profile
+Thumbs.db
