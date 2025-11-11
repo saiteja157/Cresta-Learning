@@ -13,7 +13,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Cresta Learning",
-  description: "Elevate Your Skills at Cresta Learning",
+  description: "Cresta Learning helps you build real-world skills with practical lessons, guided projects, and simple explanations.",
   // other metadata
 };
 
